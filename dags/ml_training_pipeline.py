@@ -32,7 +32,7 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 ENVIRONMENT = Variable.get("environment", default_var="dev")
 ACCURACY_THRESHOLD = float(Variable.get("accuracy_threshold", default_var="0.75"))
 MLFLOW_TRACKING_URI = Variable.get("mlflow_tracking_uri", default_var="http://localhost:5000")
-DATA_PATH = Variable.get("data_path", default_var="./data")
+DATA_PATH = Variable.get("data_path", default_var="../datasets")
 
 # Environment-specific settings
 if ENVIRONMENT == "prod":
