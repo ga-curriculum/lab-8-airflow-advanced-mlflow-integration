@@ -1,7 +1,7 @@
 # Requirements for Lab 08: Production ML Pipeline with Airflow + MLflow
 
 # Core
-apache-airflow==2.7.3
+apache-airflow==3.2.1rc1
 mlflow>=2.8.0
 
 # ML
@@ -10,4 +10,4 @@ pandas>=2.0.0
 numpy>=1.24.0
 
 # Note: Install Airflow with constraints:
-# pip install "apache-airflow==2.7.3" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.7.3/constraints-3.9.txt"
+# pip install "apache-airflow==3.2.1rc1" --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.7.3/constraints-3.9.txt"
